@@ -40,7 +40,7 @@ Continuity Receipt does not require WhiteMagic.
 Working notes and docs: [whitemagic.dev](https://whitemagic.dev)
 
 The current open-alpha release is
-[v11.2.1](https://github.com/lbailey94/whitemagic/releases/tag/v11.2.1)
+[v11.3.0](https://github.com/lbailey94/whitemagic/releases/tag/v11.3.0)
 (GitHub release, npm `latest`, and the website installer on Linux x86-64,
 Linux arm64, and macOS arm64).
 [Gen2 9.3.4](https://github.com/lbailey94/whitemagic/releases/tag/v9.3.4)
