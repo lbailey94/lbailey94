@@ -36,6 +36,7 @@ Continuity Receipt does not require WhiteMagic.
 | **Review a protocol** — spec, 80 vectors, three verifier implementations (Python, Rust, TypeScript) | [`continuity-receipt`](https://github.com/lbailey94/continuity-receipt) |
 | **Attack the architecture** — containment review snapshot & governed execution | [`mandala`](https://github.com/lbailey94/mandala) · [`mandalaos-gate-lite`](https://github.com/lbailey94/mandalaos-gate-lite) |
 | **Verify memory integrity** — client-side encrypted crystals & off-store commitments | [`whitemagic-crystal`](https://github.com/lbailey94/whitemagic-crystal) · [AGMI scorecard (`10/10`)](https://agentmemoryintegrity.org/stores/whitemagic-crystals.html) |
+| **Train & verify secure code RL** — 19-rule CWE AST+Rust grader, `bwrap` confinement, SHA-256 receipts & L4 Triton kernels | [`whitemagic-halo-secure-code`](https://github.com/lbailey94/whitemagic-halo-secure-code) (`whitecircle/halo`, Apache-2.0) |
 
 Working notes and docs: [whitemagic.dev](https://whitemagic.dev)
 
